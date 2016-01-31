@@ -66,7 +66,7 @@ See each integration for detailed information.
 
 You're ready to install and try things out.
 
-- [Install](https://github.com/pyblish/pyblish-x/wiki/Installation)
+- [Install](https://github.com/pyblish/pyblish/wiki/Installation)
 
 [maya]: https://github.com/pyblish/pyblish-maya/wiki
 [nuke]: https://github.com/pyblish/pyblish-nuke/wiki

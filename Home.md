@@ -19,17 +19,14 @@ Have a look at any of the pre-packaged installations for Pyblish, depending on y
 - [Pyblish for Windows][win]
 - [Pyblish for Linux][linux]
 - [Pyblish for OSX][osx]
-- [Pyblish X][x]
 
 [win]: https://github.com/pyblish/pyblish-win/wiki
 [linux]: https://github.com/pyblish/pyblish-linux
 [osx]: https://github.com/pyblish/pyblish-osx
-[x]: https://github.com/pyblish/pyblish-x
 
 ### Contact
 
 For questions, bug reports or just general chit-chat - you can find us, along with the community, in the [Forums](forums.pyblish.com) and on [Gitter][gitter].
 
-[module]: https://github.com/pyblish/pyblish-x/wiki/Modularisation
 [gitter]: https://gitter.im/pyblish/pyblish
 [tracker]: ../../issues

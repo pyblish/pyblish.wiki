@@ -22,9 +22,3 @@ Each integration provides support for a given host, for detailed information abo
 class MyPlugin(...):
    hosts = ["maya"]
 ```
-
-**See also**
-
-- [Pyblish X][x]
-
-[x]: https://github.com/pyblish/pyblish-x/wiki/Modularisation#organisation
