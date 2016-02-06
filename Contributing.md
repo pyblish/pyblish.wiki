@@ -2,6 +2,7 @@ This page describes how to start contributing to Pyblish.
 
 **See also**
 
+- [Developer Guide](https://pyblish.gitbooks.io/developer-guide/content/)
 - [[Writing Extensions]]
 - [[Writing Integrations]]
 
