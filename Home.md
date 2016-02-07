@@ -21,8 +21,8 @@ Have a look at any of the pre-packaged installations for Pyblish, depending on y
 - [Pyblish for OSX][osx]
 
 [win]: https://github.com/pyblish/pyblish-win/wiki
-[linux]: https://github.com/pyblish/pyblish-linux
-[osx]: https://github.com/pyblish/pyblish-osx
+[linux]: https://github.com/pyblish/pyblish-linux/wiki/Installation
+[osx]: https://github.com/pyblish/pyblish-linux/wiki/Installation
 
 ### Contact
 
