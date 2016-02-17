@@ -8,7 +8,7 @@
 
 Pyblish is an open source publishing framework for the visual effects and games pipeline.
 
-- [Getting Started](http://forums.pyblish.com/t/pyblish-by-example)
+- [Getting Started](http://forums.pyblish.com/t/learning-pyblish-by-example)
 - [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
 - [[Frequently asked questions|FAQ]]
 
