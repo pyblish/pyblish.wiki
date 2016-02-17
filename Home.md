@@ -1,15 +1,15 @@
-Welcome, here's a video introduction to Pyblish.
-
 [![][0]][1]
 
-[0]: https://cloud.githubusercontent.com/assets/2152766/12704096/b74e8778-c84a-11e5-94f6-adc0c3c50447.png
-[1]: https://www.youtube.com/watch?v=j5uUTW702-U
+Welcome to Pyblish.
 
 **Quick links**
 
 - [[Installation]]
 - [Tutorial](http://forums.pyblish.com/t/learning-pyblish-by-example)
 - [Forums](http://forums.pyblish.com)
+
+[0]: https://cloud.githubusercontent.com/assets/2152766/12704096/b74e8778-c84a-11e5-94f6-adc0c3c50447.png
+[1]: https://www.youtube.com/watch?v=j5uUTW702-U
 
 <br>
 <br>
@@ -45,7 +45,7 @@ Some have reported this summary to make sense.
 
 But for most users, considering they have *no* prior experience with publishing, skimming the getting started guide is the most direct route to knowing whether it is for you or not.
 
-- http://forums.pyblish.com/t/learning-pyblish-by-example
+- [Pyblish by example](http://forums.pyblish.com/t/learning-pyblish-by-example)
 
 <br>
 <br>
