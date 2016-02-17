@@ -11,10 +11,10 @@ Welcome, here's a video introduction to Pyblish.
 - [Tutorial](http://forums.pyblish.com/t/learning-pyblish-by-example)
 - [Forums](http://forums.pyblish.com)
 
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
 ### What is it?
 
 Pyblish answers the two most commonly asked questions by artists and TDs.
@@ -79,6 +79,10 @@ Pyblish is meant to expose publishing to the general public and improve the prac
 
 Originally created by [Abstract Factory](http://abstractfactory.io), a research and development company based in London with founder [Marcus Ottosson](https://www.linkedin.com/in/marcusottosson), Pyblish always has been and always will be a free and open source framework for anyone to join.
 
+<br>
+<br>
+<br>
+
 ### Installation
 
 Have a look at any of the pre-packaged installations for Pyblish, depending on your flavour.
@@ -90,6 +94,10 @@ Have a look at any of the pre-packaged installations for Pyblish, depending on y
 [win]: https://github.com/pyblish/pyblish-win/wiki
 [linux]: https://github.com/pyblish/pyblish-linux/wiki/Installation
 [osx]: https://github.com/pyblish/pyblish-linux/wiki/Installation
+
+<br>
+<br>
+<br>
 
 ### Contact
 
