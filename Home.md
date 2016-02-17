@@ -101,7 +101,7 @@ Have a look at any of the pre-packaged installations for Pyblish, depending on y
 
 ### Contact
 
-For questions, bug reports or just general chit-chat - you can find us, along with the community, in the [Forums](forums.pyblish.com) and on [Gitter][gitter].
+For questions, bug reports or just general chit-chat - you can find us, along with the community, in the [Forums](http://forums.pyblish.com) and on [Gitter][gitter].
 
 [gitter]: https://gitter.im/pyblish/pyblish
 [tracker]: ../../issues
