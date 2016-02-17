@@ -32,6 +32,7 @@ Pyblish answers the two most commonly asked questions by artists and TDs.
 ```
 
 Technically, Pyblish is a test-runner and file exporter. The idea being that you export only what has passed the tests.
+
 Clearly stating what Pyblish is and does has been a challenge since it was born.
 
 To those familiar with publishing in major studios, odds are it's very similar. The issue lies in how different publishing is to different people and studios. For example, some test and some do not. Pyblish assumes you do.
