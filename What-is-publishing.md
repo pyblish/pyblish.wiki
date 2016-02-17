@@ -23,6 +23,26 @@ With publishing, errors can be caught *before* they get a chance to infect any p
 - [[How it works]]
 - [Learn Pyblish by Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
 
+### Assembly Line Analogy
+
+The assembly line is perhaps the most common analogy to film and games production in general, and applies well to publishing and Pyblish as well.
+
+```
+    modeler      ____        rigger
+                |\   \
+       o        | \   \        o
+      / \       ||\\   \      / \
+ ____/___\_____ ||_\\   \ ___/___\_____
+o\_____________\ \__|\___\\____________\
+\o______________oo__||   | o___________o
+                    ||   |
+                    ||   |
+                    \|___|
+
+                  contract
+```
+
+
 [testing2]: http://istqbexamcertification.com/what-is-a-software-testing/
 [testing]: http://www.softwaretestinghelp.com/types-of-software-testing/
 [testing_ref]: http://istqbexamcertification.com/what-is-a-software-testing/
