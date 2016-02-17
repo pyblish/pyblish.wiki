@@ -1,9 +1,20 @@
+Welcome, here's a video introduction to Pyblish.
+
 [![][0]][1]
-(click to play)
 
 [0]: https://cloud.githubusercontent.com/assets/2152766/12704096/b74e8778-c84a-11e5-94f6-adc0c3c50447.png
 [1]: https://www.youtube.com/watch?v=j5uUTW702-U
 
+**Quick links**
+
+- [[Installation]]
+- [Tutorial](http://forums.pyblish.com/t/learning-pyblish-by-example)
+- [Forums](http://forums.pyblish.com)
+
+
+<br>
+<br>
+<br>
 ### What is it?
 
 Pyblish answers the two most commonly asked questions by artists and TDs.
@@ -25,6 +36,20 @@ Clearly stating what Pyblish is and does has been a challenge since it was born.
 
 To those familiar with publishing in major studios, odds are it's very similar. The issue lies in how different publishing is to different people and studios. For example, some test and some do not. Pyblish assumes you do.
 
+```
+    modeler      ____        rigger
+                |\   \
+       o        | \   \        o
+      / \       ||\\   \      / \
+ ____/___\_____ ||_\\   \ ___/___\_____
+o\_____________\ \__|\___\\____________\
+\o______________oo__||   | o___________o
+                    ||   |
+                    ||   |
+                    \|___|
+
+                  contract
+```
 For others, feel free to consider it a test-runner, much like `nose`. But where `nose` applies to software, Pyblish applies to content - the kind of content you create in Maya, Nuke, Photoshop, Zbrush and Mari etc. In those cases, `nose` is less of an ideal choice, due to the end user being artists and not software developers. Artists needs something tangible and up-front, something they can interact with.
 
 Some have reported this summary to make sense.
@@ -38,6 +63,20 @@ But for most users, considering they have *no* prior experience with publishing,
 <br>
 <br>
 <br>
+
+### Why Pyblish?
+
+Every successful studio I have ever worked at published. Unfortunately, publishing is a rather mystic art known only to those who stand on the shoulders of giants; where the giants are only found in-house at major studios.
+
+Pyblish is meant to expose publishing to the general public and improve the practice overall.
+
+<br>
+<br>
+<br>
+
+### Who makes it?
+
+Originally created by [Abstract Factory](http://abstractfactory.io), a research and development company based in London with founder [Marcus Ottosson](https://www.linkedin.com/in/marcusottosson), Pyblish always has been and always will be a free and open source framework for anyone to join.
 
 ### Installation
 
