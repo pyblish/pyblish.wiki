@@ -18,10 +18,9 @@ In the illustration above, no testing or validation takes place, thus leaving yo
 
 With publishing, errors can be caught *before* they get a chance to infect any part of your pipeline. The end result is happier developers, happier artists and happier clients.
 
-**See also**
-
-- [[How it works]]
-- [Learn Pyblish by Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
+<br>
+<br>
+<br>
 
 ### Assembly Line Analogy
 
@@ -41,6 +40,11 @@ o\_____________\ \__|\___\\____________\
 
                   contract
 ```
+
+**See also**
+
+- [[How it works]]
+- [Learn Pyblish by Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
 
 
 [testing2]: http://istqbexamcertification.com/what-is-a-software-testing/
