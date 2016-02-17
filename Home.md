@@ -37,20 +37,6 @@ Clearly stating what Pyblish is and does has been a challenge since it was born.
 
 To those familiar with publishing in major studios, odds are it's very similar. The issue lies in how different publishing is to different people and studios. For example, some test and some do not. Pyblish assumes you do.
 
-```
-    modeler      ____        rigger
-                |\   \
-       o        | \   \        o
-      / \       ||\\   \      / \
- ____/___\_____ ||_\\   \ ___/___\_____
-o\_____________\ \__|\___\\____________\
-\o______________oo__||   | o___________o
-                    ||   |
-                    ||   |
-                    \|___|
-
-                  contract
-```
 For others, feel free to consider it a test-runner, much like `nose`. But where `nose` applies to software, Pyblish applies to content - the kind of content you create in Maya, Nuke, Photoshop, Zbrush and Mari etc. In those cases, `nose` is less of an ideal choice, due to the end user being artists and not software developers. Artists needs something tangible and up-front, something they can interact with.
 
 Some have reported this summary to make sense.
