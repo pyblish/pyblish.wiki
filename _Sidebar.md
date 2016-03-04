@@ -9,12 +9,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Learn By Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
 - [API Documentation*](https://github.com/pyblish/pyblish.api/wiki)
 
-**Reference**
-
-- [[Graphical User Interface]]
-- [[Command-line Interface]]
-- [[Tale of Three APIs]]
-
 **Developer Resources**
 
 - [[Contributing]]
