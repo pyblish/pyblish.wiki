@@ -63,7 +63,7 @@ Pyblish is meant to expose publishing to the general public and improve the prac
 
 ### Who makes it?
 
-Originally created by [Abstract Factory](http://abstractfactory.io), a research and development company based in London with founder [Marcus Ottosson](https://www.linkedin.com/in/marcusottosson), Pyblish always has been and always will be a free and open source framework for anyone to join.
+My name is [Marcus Ottosson](https://www.linkedin.com/in/marcusottosson) and I work in visual effects industry.
 
 <br>
 <br>
@@ -71,30 +71,19 @@ Originally created by [Abstract Factory](http://abstractfactory.io), a research 
 
 ### Installation
 
-Installation involves (1) installing dependencies and (2) cloning this repository.
+Pyblish is a pure-Python framework with no dependencies, to install, download the `zip` archive and extract the contents of `/pythonpath` anywhere on your `PYTHONPATH`.
 
-**1. Dependencies**
+- [Download `pyblish.zip`](https://github.com/pyblish/pyblish/archive/master.zip)
 
-You can either build the [[dependencies]] yourself, or download [Pyblish Shell] for your platform, a bundle of pre-compiled Pyblish dependencies.
+For more installation options, refer to the advanced installation guide.
 
-- [Pyblish Shell]
+- [[Advanced Installation]]
 
-[Pyblish Shell]: https://github.com/pyblish/pyblish-shell/releases
+[Pyblish QML]: https://github.com/pyblish/pyblish-qml
 
-**2. Cloning**
+Pyblish also ships with an optional GUI called [Pyblish QML], for more information on how to get set-up with it, have a look at its installation guide.
 
-The final step of the process is cloning Pyblish itself and appending it to your `PYTHONPATH`.
-
-```bash
-$ git clone https://github.com/pyblish/pyblish
-$ set PYTHONPATH=%cd%/pyblish/pythonpath       # Windows
-$ export PYTHONPATH=$(pwd)/pyblish/pythonpath  # Linux & OSX
-$ pyblish_shell -m pyblish_qml --debug
-```
-
-You should be seeing a Pyblish QML window with lots of instances and plug-ins. Go on, hit the "play" button and watch it go!
-
-Now you can move on to the [[Usage Guide]].
+- [Pyblish QML Installation](https://github.com/pyblish/pyblish-qml/wiki/Installation-Guide)
 
 <br>
 <br>
