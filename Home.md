@@ -71,19 +71,9 @@ My name is [Marcus Ottosson](https://www.linkedin.com/in/marcusottosson) and I w
 
 ### Installation
 
-Pyblish is a pure-Python framework with no dependencies, to install, download the `zip` archive and extract the contents of `/pythonpath` anywhere on your `PYTHONPATH`.
+Pyblish is a pure-Python framework with no dependencies
 
-- [Download `pyblish.zip`](https://github.com/pyblish/pyblish/archive/master.zip)
-
-For more installation options, refer to the advanced installation guide.
-
-- [[Advanced Installation]]
-
-[Pyblish QML]: https://github.com/pyblish/pyblish-qml
-
-Pyblish also ships with an optional GUI called [Pyblish QML], for more information on how to get set-up with it, have a look at its installation guide.
-
-- [Pyblish QML Installation](https://github.com/pyblish/pyblish-qml/wiki/Installation-Guide)
+- [[Installation Guide|Installation]]
 
 <br>
 <br>
