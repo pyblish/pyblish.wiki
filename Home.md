@@ -71,15 +71,30 @@ Originally created by [Abstract Factory](http://abstractfactory.io), a research 
 
 ### Installation
 
-Have a look at any of the pre-packaged installations for Pyblish, depending on your flavour.
+Installation involves (1) installing dependencies and (2) cloning this repository.
 
-- [Pyblish for Windows][win]
-- [Pyblish for Linux][linux]
-- [Pyblish for OSX][osx]
+**1. Dependencies**
 
-[win]: https://github.com/pyblish/pyblish-win/wiki
-[linux]: https://github.com/pyblish/pyblish-linux/wiki/Installation
-[osx]: https://github.com/pyblish/pyblish-linux/wiki/Installation
+You can either build the [[dependencies]] yourself, or download [Pyblish Shell] for your platform, a bundle of pre-compiled Pyblish dependencies.
+
+- [Pyblish Shell]
+
+[Pyblish Shell]: https://github.com/pyblish/pyblish-shell/releases
+
+**2. Cloning**
+
+The final step of the process is cloning Pyblish itself and appending it to your `PYTHONPATH`.
+
+```bash
+$ git clone https://github.com/pyblish/pyblish
+$ set PYTHONPATH=%cd%/pyblish/pythonpath       # Windows
+$ export PYTHONPATH=$(pwd)/pyblish/pythonpath  # Linux & OSX
+$ pyblish_shell -m pyblish_qml --debug
+```
+
+You should be seeing a Pyblish QML window with lots of instances and plug-ins. Go on, hit the "play" button and watch it go!
+
+Now you can move on to the [[Usage Guide]].
 
 <br>
 <br>
