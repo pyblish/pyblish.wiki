@@ -13,13 +13,13 @@ Pyblish is a pure-Python library, you can use it either as-is, via it's command-
 
 ##### Common plug-ins
 
-The following plug-ins must be implemented for every integrations.
+The following plug-ins must be implemented for every integration.
 
 |Name                         |Key              | Value           
 |-----------------------------|-----------------|----------------------------
-|select_current_file.py       |currentFile      | The currently opened file
-|select_current_workspace.py  |currentWorkspace | (Optional) The currently opened workspace or project
-|select_host_version.py       |hostVersion      | (Optional) Version of current host
+|collect_current_file.py       |currentFile      | The currently opened file
+|collect_current_workspace.py  |currentWorkspace | (Optional) The currently opened workspace or project
+|collect_host_version.py       |hostVersion      | (Optional) Version of current host
 
 <br>
 <br>
