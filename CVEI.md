@@ -44,8 +44,8 @@ See which one of these are true for you in order to determine whether or not you
 
 - No plug-in make modifications to its input (**1** point)
 - No plug-in depend on another plug-in (**2** points)
-- Selection is the only point at which data is *read* out-of-band (**3** points)
-- Conform is the only point at which data is *written* out-of-band (**2** points)
+- Collection is the only point at which data is *read* out-of-band (**3** points)
+- Integration is the only point at which data is *written* out-of-band (**2** points)
 - All plug-ins are compatible with both Python 2 and 3 (**1** point)
 
 | Points   | Result                 | Badge          
